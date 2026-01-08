@@ -1,0 +1,625 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/PyyWork/verifuck/PipelineCPU
+valu
+Z0 !s110 1767188430
+!i10b 1
+!s100 Sk[__[g<okfcYJQHCgCUd3
+IM3e]C_eB`R1:hlJ[j2ZR23
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dD:/PyyWork/verifuck/cpupipe
+Z3 w1767186249
+Z4 8./alu.v
+Z5 F./alu.v
+L0 2
+Z6 OP;L;10.6c;65
+r1
+!s85 0
+31
+Z7 !s108 1767188430.000000
+!s107 ./rrf.v|./regMEM_WB.v|./regIF_ID.v|./regID_EX.v|./regEX_MEM.v|./pc.v|./mcu.v|./im.v|./ext.v|./dm.v|./dataindanger.v|./cputest.v|./cpupipe.v|./alu.v|./BranchAndJumpHazard.v|
+Z8 !s90 -reportprogress|300|./BranchAndJumpHazard.v|./alu.v|./cpupipe.v|./cputest.v|./dataindanger.v|./dm.v|./ext.v|./im.v|./mcu.v|./pc.v|./regEX_MEM.v|./regID_EX.v|./regIF_ID.v|./regMEM_WB.v|./rrf.v|
+!i113 1
+Z9 tCvgOpt 0
+vALU
+Z10 !s110 1767186031
+!i10b 1
+!s100 `1KhbNjl2R^^_kj[YD5>E3
+I8THZUHAWReLkP8lW?Z>M^2
+R1
+R2
+w1767184021
+R4
+R5
+L0 2
+R6
+r1
+!s85 0
+31
+Z11 !s108 1767186031.000000
+Z12 !s107 ./rrf.v|./regMEM_WB.v|./regIF_ID.v|./regID_EX.v|./regEX_MEM.v|./pc.v|./mcu.v|./im.v|./ext.v|./dm.v|./cputest.v|./cpupipe.v|./alu.v|./DataHazard.v|./BranchAndJumpHazard.v|
+Z13 !s90 -reportprogress|300|./BranchAndJumpHazard.v|./DataHazard.v|./alu.v|./cpupipe.v|./cputest.v|./dm.v|./ext.v|./im.v|./mcu.v|./pc.v|./regEX_MEM.v|./regID_EX.v|./regIF_ID.v|./regMEM_WB.v|./rrf.v|
+!i113 1
+R9
+n@a@l@u
+vbranchandjumphazard
+R0
+!i10b 1
+!s100 JKUJ8S`FhaKDG9@zo45050
+IN2jT5YJfToeV@HOY6LAez0
+R1
+R2
+R3
+Z14 8./BranchAndJumpHazard.v
+Z15 F./BranchAndJumpHazard.v
+L0 2
+R6
+r1
+!s85 0
+31
+R7
+Z16 !s107 ./rrf.v|./regMEM_WB.v|./regIF_ID.v|./regID_EX.v|./regEX_MEM.v|./pc.v|./mcu.v|./im.v|./ext.v|./dm.v|./dataindanger.v|./cputest.v|./cpupipe.v|./alu.v|./BranchAndJumpHazard.v|
+R8
+!i113 1
+R9
+vBranchAndJumpHazard
+R10
+!i10b 1
+!s100 8X0I8BhP7A0[OJ9imSUYk2
+IC:IAk1NBnFH5<VF<=:mk@2
+R1
+R2
+w1767184013
+R14
+R15
+L0 2
+R6
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 1
+R9
+n@branch@and@jump@hazard
+vcontroller
+R0
+!i10b 1
+!s100 OgVm3c?Z?0KcfN1_5zj7]1
+IzXk@WOZIM]kIfIRdXf71f0
+R1
+R2
+R3
+Z17 8./mcu.v
+Z18 F./mcu.v
+L0 2
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 1
+R9
+vController
+R10
+!i10b 1
+!s100 Y]Ni6<em;h5ziF]NT2DXS0
+IfMZP=ON36PDFlHk;UCT810
+R1
+R2
+w1767184006
+R17
+R18
+L0 2
+R6
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 1
+R9
+n@controller
+vcpupipe
+R0
+!i10b 1
+!s100 ;Gb1nF0FCW1ITBEn1^YVO1
+I=10_eTVfR`Y9>K]T:@>:Y2
+R1
+R2
+Z19 w1767186639
+8./cpupipe.v
+F./cpupipe.v
+L0 2
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 1
+R9
+vdatahazard
+R0
+!i10b 1
+!s100 7]?PFJ[:I_c^4@9j8P_dn2
+I9<5Y<PTjHg1OKR92BQD;b2
+R1
+R2
+R3
+8./dataindanger.v
+F./dataindanger.v
+L0 2
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 1
+R9
+vDataHazard
+R10
+!i10b 1
+!s100 aK_C[P?AzmX`=D:@Cn6Fk2
+Iei=X[FERU<>CLVnI9Y^Vi1
+R1
+R2
+w1767184001
+8./DataHazard.v
+F./DataHazard.v
+L0 2
+R6
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 1
+R9
+n@data@hazard
+vdatamem
+R0
+!i10b 1
+!s100 cH:X2=]9LC9a_8CY1Ie:n3
+IJVCFSnL]z0XoAOYf9>[PQ3
+R1
+R2
+w1767186547
+Z20 8./dm.v
+Z21 F./dm.v
+L0 2
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 1
+R9
+vDataMem
+R10
+!i10b 1
+!s100 5^GgHK277;Q>O<A`F3G`^0
+Imm9`i;3157F;5HLjcPoaT2
+R1
+R2
+w1767184032
+R20
+R21
+L0 2
+R6
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 1
+R9
+n@data@mem
+vex_mem_reg
+R0
+!i10b 1
+!s100 YPFCiPPDk9GDA7[80l>_B1
+Ijj:_>e^OiJzRSe3iHI=VZ1
+R1
+R2
+R3
+Z22 8./regEX_MEM.v
+Z23 F./regEX_MEM.v
+L0 2
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 1
+R9
+vEX_MEM_Reg
+R10
+!i10b 1
+!s100 nT?LXO`4XA;B1NfB6KzSn0
+I6T>k4DPF1JX9@aLZHR`W<0
+R1
+R2
+w1767184066
+R22
+R23
+L0 2
+R6
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 1
+R9
+n@e@x_@m@e@m_@reg
+vid_ex_reg
+R0
+!i10b 1
+!s100 eSAK<V?E[YV>c=M?^OgFl3
+IllleL1?=ZKk:UkDTSc4f13
+R1
+R2
+R3
+Z24 8./regID_EX.v
+Z25 F./regID_EX.v
+L0 2
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 1
+R9
+vID_EX_Reg
+R10
+!i10b 1
+!s100 0]?>T:44`P>G<aohZ5?_l3
+IP8Yn=fBPTPmL6Fz_dze?b1
+R1
+R2
+w1767184075
+R24
+R25
+L0 2
+R6
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 1
+R9
+n@i@d_@e@x_@reg
+vif_id_reg
+R0
+!i10b 1
+!s100 i]dS<1f6lH:OUSaQ4nGM:1
+Iz;Vl93M94Ac1LP86g>Ba`3
+R1
+R2
+R3
+Z26 8./regIF_ID.v
+Z27 F./regIF_ID.v
+L0 2
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 1
+R9
+vIF_ID_Reg
+R10
+!i10b 1
+!s100 Tg?EVcz`C>RaL[o]jjF[90
+IKM;9CkIo_kFN;kZznU6om0
+R1
+R2
+w1767184080
+R26
+R27
+L0 2
+R6
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 1
+R9
+n@i@f_@i@d_@reg
+vimmextend
+R0
+!i10b 1
+!s100 YlCJZag]4L65lijJOH<XC0
+I^WKYz5;=<h>UkWo8fV>0g2
+R1
+R2
+R3
+Z28 8./ext.v
+Z29 F./ext.v
+L0 2
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 1
+R9
+vImmExtend
+R10
+!i10b 1
+!s100 L@2MXPEhh9GM5MS@@jRTc0
+IClFnI53>SYKQ1II@I;Qo^2
+R1
+R2
+w1767183992
+R28
+R29
+L0 2
+R6
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 1
+R9
+n@imm@extend
+vinstmem
+R0
+!i10b 1
+!s100 @ATDQd8`0O_0WzaF@H^B81
+IH4;T]1aOmHIh^L2G[hibZ0
+R1
+R2
+R3
+Z30 8./im.v
+Z31 F./im.v
+L0 3
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 1
+R9
+vInstMem
+R10
+!i10b 1
+!s100 B0fl<D]@AIz33ml8Jz8dX3
+IR5Ek?3WQg6YCSIVGJ=LOe2
+R1
+R2
+w1767185876
+R30
+R31
+L0 3
+R6
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 1
+R9
+n@inst@mem
+vmem_wb_reg
+R0
+!i10b 1
+!s100 ;kiE2oQO5XozXnYN`GlEB1
+I0mJSYgEc7GOC]S;dL5KF70
+R1
+R2
+R3
+Z32 8./regMEM_WB.v
+Z33 F./regMEM_WB.v
+L0 2
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 1
+R9
+vMEM_WB_Reg
+R10
+!i10b 1
+!s100 5mfWlTWFBE1J`4e5<dMPj0
+IGMdLgFGYNo[nIbR]E28Fb1
+R1
+R2
+w1767184084
+R32
+R33
+L0 2
+R6
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 1
+R9
+n@m@e@m_@w@b_@reg
+vpc
+R0
+!i10b 1
+!s100 EUhR_>0`?@E_37zn?8MJP1
+IDM<_=LSPJ8F0HPcY@W9ek1
+R1
+R2
+R3
+Z34 8./pc.v
+Z35 F./pc.v
+L0 2
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 1
+R9
+vPC
+R10
+!i10b 1
+!s100 _FnREV@JC:=kjQXgV<P270
+IVIVA>VzzIB^kc<kmY[L4T1
+R1
+R2
+w1767184051
+R34
+R35
+L0 2
+R6
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 1
+R9
+n@p@c
+vPipelineCPU
+Z36 !s110 1767184643
+!i10b 1
+!s100 <caG[Ug]dj<W<bOid8M^21
+I^TcMCXFUgFLnk7`dlO3C31
+R1
+R2
+w1767184061
+8./PipelineCPU.v
+F./PipelineCPU.v
+L0 2
+R6
+r1
+!s85 0
+31
+Z37 !s108 1767184643.000000
+Z38 !s107 ./rrf.v|./regMEM_WB.v|./regIF_ID.v|./regID_EX.v|./regEX_MEM.v|./pc.v|./mcu.v|./im.v|./ext.v|./dm.v|./cputest.v|./alu.v|./PipelineCPU.v|./DataHazard.v|./BranchAndJumpHazard.v|
+Z39 !s90 -reportprogress|300|./BranchAndJumpHazard.v|./DataHazard.v|./PipelineCPU.v|./alu.v|./cputest.v|./dm.v|./ext.v|./im.v|./mcu.v|./pc.v|./regEX_MEM.v|./regID_EX.v|./regIF_ID.v|./regMEM_WB.v|./rrf.v|
+!i113 1
+R9
+n@pipeline@c@p@u
+vregfile
+R0
+!i10b 1
+!s100 OFJa_e`ez1KWZLTkP:YfN3
+Ia:eR0LCmR>9N]AkJ=AF7a0
+R1
+R2
+R3
+Z40 8./rrf.v
+Z41 F./rrf.v
+L0 2
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 1
+R9
+vRegFile
+R10
+!i10b 1
+!s100 ;<ON2bJ0;1><jF4lYf0UX3
+IZf9zYmV8bhY4zLA]P1kRI1
+R1
+R2
+w1767184071
+R40
+R41
+L0 2
+R6
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 1
+R9
+n@reg@file
+vtb
+R0
+!i10b 1
+!s100 >9;YSbCbIA83mjmM1PVO13
+I<m3P0O2Uf^=?iFiWIAo]51
+R1
+R2
+R19
+Z42 8./cputest.v
+Z43 F./cputest.v
+L0 3
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 1
+R9
+vTestBench
+R36
+!i10b 1
+!s100 IJ7l6TKf4AC`;Fc]4@0n`3
+IK1HVbk?b=XI9OIk_E[GIY3
+R1
+R2
+w1767182657
+R42
+R43
+L0 3
+R6
+r1
+!s85 0
+31
+R37
+R38
+R39
+!i113 1
+R9
+n@test@bench
